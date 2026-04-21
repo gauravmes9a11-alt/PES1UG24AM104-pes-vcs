@@ -376,7 +376,12 @@ The test program verifies:
 
 **📸 Screenshot 1A:** Output of `./test_objects` showing all tests passing.
 
+<img width="1919" height="228" alt="image" src="https://github.com/user-attachments/assets/ac68fd5a-b622-4cef-823a-44a29517b277" />
+
+
 **📸 Screenshot 1B:** `find .pes/objects -type f` showing the sharded directory structure.
+
+<img width="1919" height="178" alt="image" src="https://github.com/user-attachments/assets/bab8c5a4-6e5f-448b-a86f-91df7efcded1" />
 
 ---
 
@@ -408,7 +413,12 @@ The test program verifies:
 
 **📸 Screenshot 2A:** Output of `./test_tree` showing all tests passing.
 
+<img width="1916" height="167" alt="image" src="https://github.com/user-attachments/assets/68515758-2fc1-4637-88c5-4804ecc56d05" />
+
+
 **📸 Screenshot 2B:** Pick a tree object from `find .pes/objects -type f` and run `xxd .pes/objects/XX/YYY... | head -20` to show the raw binary format.
+
+<img width="1919" height="292" alt="image" src="https://github.com/user-attachments/assets/7078c36a-2ff2-40ab-824f-629e730f2a5a" />
 
 ---
 
